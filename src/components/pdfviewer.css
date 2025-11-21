@@ -1,0 +1,83 @@
+.layout-container {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background: #f5f7fa;
+}
+
+/* LEFT THUMBNAILS */
+.thumbnail-panel {
+  width: 150px;
+  overflow-y: scroll;
+  background: #ffffff;
+  border-right: 1px solid #ddd;
+  padding: 10px;
+}
+
+.thumbnail {
+  margin-bottom: 10px;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.thumbnail:hover {
+  background: #e9f3ff;
+}
+
+.active-thumb {
+  background: #007bff;
+  color: white;
+}
+
+/* CENTER */
+.pdf-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.toolbar {
+  padding: 10px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  gap: 10px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.pdf-scroll {
+  overflow-y: scroll;
+  height: calc(100vh - 50px);
+  padding: 20px;
+}
+
+.pdf-scroll canvas {
+  margin: auto;
+  display: block;
+}
+
+/* RIGHT PANEL */
+.analysis-panel {
+  width: 300px;
+  padding: 20px;
+  background: #ffffff;
+  border-left: 1px solid #ddd;
+}
+
+.highlight-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.highlight-btn:hover {
+  background: #005fcc;
+}
